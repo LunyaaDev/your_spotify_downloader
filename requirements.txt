@@ -17,7 +17,7 @@ mutagen==1.47.0
 platformdirs==4.3.8
 pydantic==2.11.7
 pydantic_core==2.33.2
-Pygments==2.19.2
+Pygments==2.20.0
 pykakasi==2.3.0
 pymongo==4.14.0
 python-dateutil==2.9.0.post0
