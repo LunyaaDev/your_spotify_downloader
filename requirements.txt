@@ -44,5 +44,5 @@ urllib3==2.5.0
 uvicorn==0.23.2
 websockets==14.2
 wrapt==1.17.3
-yt-dlp==2025.8.11
+yt-dlp==2026.6.9
 ytmusicapi==1.11.0
